@@ -18,6 +18,21 @@ test: Adding missing tests or correcting existing tests
 strings.xml - 단어  
 colors.xml - 팔레트(ex. green, red ...)  
 dimens.xml - [where]\_[description]\_[what] (ex. main_contentTitle_paddingTop)  
+drawable.xml
+```
+A good naming convention will look something like.
+ic — as prefix for all icons
+bg — as prefix for all background
+selected — as suffix for selected state
+pressed — as suffix for pressed state and so on..
+Examples
+ic_asset_name
+ic_asset_name_pressed
+ic_asset_name_selected
+ic_asset_name_disabled
+ic_asset_name_activated
+bg_splash
+```
 
 ### Code
 View ID - [viewType]\_[where]\_[description]
