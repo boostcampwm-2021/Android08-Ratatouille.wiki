@@ -15,9 +15,9 @@ test: Adding missing tests or correcting existing tests
 ```
 
 ### Resource
-strings.xml - 단어
-colors.xml - 팔레트(ex. green, red ...)
-dimens.xml - [where]\_[description]\_[what] (ex. main_contentTitle_paddingTop)
+strings.xml - 단어  
+colors.xml - 팔레트(ex. green, red ...)  
+dimens.xml - [where]\_[description]\_[what] (ex. main_contentTitle_paddingTop)  
 
 ### Code
 View ID - [viewType]\_[where]\_[description]
