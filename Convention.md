@@ -35,7 +35,8 @@ bg_splash
 ```
 
 ### Code
-View ID - [viewType]\_[where]\_[description]
+View ID - [viewType]\_[where]\_[description]  
+LiveData - live~ (Ex. liveRecipe)
 
 ### Git Workflow
 main
