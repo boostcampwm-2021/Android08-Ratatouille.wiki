@@ -1,5 +1,6 @@
 ## Rules
-- [Convention]()
+- [Convention](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Convention)
+- [Ground Rules](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Ground-Rules)
 
 ## 사용한 기술
 - [Clean Architecture](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Clean-Architecture)
