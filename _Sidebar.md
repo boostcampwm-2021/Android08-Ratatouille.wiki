@@ -2,7 +2,9 @@
 - [Convention]()
 
 ## 사용한 기술 소개
-- [Clean Architecture] 
+- [Clean Architecture](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Clean-Architecture)
+- []()
+- []()
 
 ## 스크럼 기록
 
