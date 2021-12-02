@@ -1,6 +1,3 @@
-# Paging
-
-Created: 2021년 12월 2일 오후 7:59
 |Local|Remote|
 |----|----|
 |![my_paging](https://user-images.githubusercontent.com/56161518/144429845-dc1bdcf9-bfc1-4593-b723-6a07664c44b6.gif)|![other_paging](https://user-images.githubusercontent.com/56161518/144429876-38a50da1-da17-4c9b-8f72-58196da740b7.gif)|
