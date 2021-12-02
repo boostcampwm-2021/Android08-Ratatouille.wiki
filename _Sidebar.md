@@ -18,4 +18,6 @@
 - [스크림 3주차(11.08~11.12)](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-3%EC%A3%BC%EC%B0%A8(2021.11.08-~-2021.11.12))
 - [스크림 4주차(11.15~11.19)](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-4%EC%A3%BC%EC%B0%A8-(11.15~11.19))
 - [스크림 5주차(11.22~11.26)](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-5%EC%A3%BC%EC%B0%A8)
+- [스크림 6주차(11.29~12.03)](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-6%EC%A3%BC%EC%B0%A8)
 
+## 회고
