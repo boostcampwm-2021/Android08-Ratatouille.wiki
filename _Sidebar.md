@@ -1,7 +1,7 @@
 ## Rules
 - [Convention]()
 
-## 사용한 기술 소개
+## 사용한 기술
 - [Clean Architecture](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Clean-Architecture)
 - [Hilt](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Hilt)
 - [Firebase](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Firebase)
