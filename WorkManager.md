@@ -21,7 +21,7 @@ Created: 2021년 12월 2일 오후 5:48
 같은 레시피에 대해 여러 번 수정할 경우 작업이 여러 번 등록되는 경우가 발생할 수 있는데, 이를 레시피 ID를 tag로 사용하여 같은 레시피에 대한 작업은 마지막 작업만 수행되도록 처리하였습니다.
 
 ## Therefore
-<img src="https://user-images.githubusercontent.com/56161518/144436566-b9791e1c-ec40-470a-a39f-a7e889b3d7cf.gif" width="60%"/>
+<img src="https://user-images.githubusercontent.com/56161518/144436566-b9791e1c-ec40-470a-a39f-a7e889b3d7cf.gif" width="80%"/>
 
 
 위의 영상에서 보이는 바와 같이 네트워크 연결이 끊어 졌다 다시 연결되면 로컬에 반영된 수정 사항이 서버에도 적용되는 것을 확인할 수 있습니다.
