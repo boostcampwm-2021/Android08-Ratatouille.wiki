@@ -8,7 +8,7 @@
 - [Firebase](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Firebase)
 - [Room](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Room)
 - [Flow](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Flow)
-- [Image Garbage Collector](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Image-Garbage-Collector)
+- [Image Garbage Collector](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Image-File-%EC%B2%98%EB%A6%AC)
 - [WorkManager](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/WorkManager)
 - [Notification](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Notification)
 - [Paging](https://github.com/boostcampwm-2021/Android08-Ratatouille/wiki/Paging)
